@@ -1,0 +1,82 @@
+:root {
+  --bs-primary: #30810a;   /* burnt orange */
+  --bs-secondary: #7e0add; /* chestnut brown */
+  --bs-info: #c28f54;      /* amber */
+  --bs-danger: #dc2626;    /* deep red */
+  --bs-success: #15803d;   /* earthy green */
+  --bs-body-bg: #e8e8e8;   /* light fall cream */
+  --bs-body-color: #431407;/* dark brown */
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--bs-body-bg);
+  color: var(--bs-body-color);
+}
+
+header {
+  background: linear-gradient(120deg, var(--bs-primary), var(--bs-secondary));
+}
+
+main {
+  flex: 1;
+  padding: 2rem;
+}
+
+#out {
+  min-height: 8rem;
+  background-color: #f7f6f5; 
+  border: 1px solid #e2e8f0;
+  border-radius: 0.375rem;
+  padding: 1rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  color: var(--bs-body-color);
+}
+
+
+#btnTitle {
+  background-color: #edc218;
+  color: #000000;
+}
+
+#btnTitle:hover {
+  background-color: #d07309;
+}
+
+#btnText {
+  background-color: #0088ff;
+  color: #000000;
+}
+
+#btnText:hover {
+  background-color: #073e96;
+}
+
+#btnBG {
+  background-color: #14d506;
+  color: #000000;
+}
+
+#btnBG:hover {
+  background-color: #067217;
+}
+
+#btnNumber {
+  background-color: #aa00ff;
+  color: #000000;
+}
+
+#btnNumber:hover {
+  background-color: #7417ff;
+}
+
+#btnClear {
+  background-color: #dc2626;
+  color: #000000;
+}
+
+#btnClear:hover {
+  background-color: #991b1b;
+}
